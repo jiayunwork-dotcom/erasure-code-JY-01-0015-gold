@@ -89,8 +89,6 @@ func ReadShardsFromDir(dir string) (shards [][]byte, present []bool, meta ShardM
 		if derr == nil {
 			shards[i] = data
 			present[i] = true
-		} else {
-			present[i] = true
 		}
 	}
 	return shards, present, meta, nil
